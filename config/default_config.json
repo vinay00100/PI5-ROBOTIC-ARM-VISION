@@ -1,0 +1,72 @@
+{
+  "camera": {
+    "device": "/dev/video2",
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "warmup_frames": 10,
+    "calibration_file": "config/camera_intrinsics.npz"
+  },
+  "detector": {
+    "threshold_mode": "auto",
+    "blur_kernel": 5,
+    "adaptive_block_size": 35,
+    "adaptive_c": 7,
+    "morph_kernel": 5,
+    "morph_open_iters": 1,
+    "morph_close_iters": 2,
+    "min_area_px": 1200,
+    "max_area_ratio": 0.05,
+    "border_margin_px": 0,
+    "min_aspect_ratio": 1.25,
+    "assume_dark_object": true,
+    "max_shape_distance": 0.35,
+    "template_file": "config/tool_template.json",
+    "roi": null
+  },
+  "grasp": {
+    "sample_steps": 40,
+    "edge_trim_ratio": 0.15,
+    "max_jaw_width_mm": 42.0,
+    "min_jaw_width_mm": 3.0,
+    "prefer_narrow_handle": true,
+    "angle_convention": "perpendicular"
+  },
+  "calibration": {
+    "homography_file": "config/homography.json",
+    "mm_per_pixel_fallback": 0.45
+  },
+  "arm": {
+    "backend": "dry_run",
+    "port": "USB",
+    "baudrate": 115200,
+    "move_duration_ms": 900,
+    "settle_delay_s": 0.25,
+    "home_pose_mm": [0.0, 165.0, 75.0],
+    "place_pose_mm": [130.0, 110.0, 20.0],
+    "approach_height_mm": 75.0,
+    "pick_z_mm": 12.0,
+    "lift_z_mm": 85.0,
+    "gripper_open_pos": 200,
+    "gripper_closed_pos": 650,
+    "link_lengths_mm": {
+      "base_height": 80.0,
+      "upper_arm": 120.0,
+      "forearm": 110.0,
+      "wrist_to_tip": 130.0
+    },
+    "servo_calibration": {
+      "6": {"center": 500, "scale": 4.1667, "min_pos": 100, "max_pos": 900},
+      "5": {"center": 500, "scale": 4.1667, "min_pos": 120, "max_pos": 880},
+      "4": {"center": 500, "scale": -4.1667, "min_pos": 120, "max_pos": 880},
+      "3": {"center": 500, "scale": -4.1667, "min_pos": 50, "max_pos": 950},
+      "2": {"center": 500, "scale": 4.1667, "min_pos": 100, "max_pos": 900},
+      "1": {"center": 500, "scale": 1.0, "min_pos": 150, "max_pos": 750}
+    }
+  },
+  "pipeline": {
+    "stability_frames": 5,
+    "max_position_jitter_px": 10.0,
+    "max_angle_jitter_deg": 8.0
+  }
+}

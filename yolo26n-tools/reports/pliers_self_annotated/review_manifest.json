@@ -1,0 +1,415 @@
+[
+  {
+    "frame_idx": 0,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 1,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 2,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 3,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 4,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 5,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 6,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 7,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 8,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 9,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 10,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.4202
+  },
+  {
+    "frame_idx": 11,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.3629
+  },
+  {
+    "frame_idx": 12,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 13,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.4645
+  },
+  {
+    "frame_idx": 14,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 15,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 16,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.3109
+  },
+  {
+    "frame_idx": 17,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 18,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 19,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 20,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 21,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 22,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 23,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 24,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 25,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 26,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 27,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 28,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 29,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 30,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 31,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 32,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 33,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 34,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 35,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 36,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 37,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 38,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 39,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 40,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 41,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 42,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 43,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 44,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 45,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 46,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 47,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 48,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 49,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 50,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 51,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 52,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 53,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 54,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 55,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 56,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 57,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 58,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 59,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 60,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 61,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.3394
+  },
+  {
+    "frame_idx": 62,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.5096
+  },
+  {
+    "frame_idx": 63,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.7403
+  },
+  {
+    "frame_idx": 64,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.7337
+  },
+  {
+    "frame_idx": 65,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.654
+  },
+  {
+    "frame_idx": 66,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.7031
+  },
+  {
+    "frame_idx": 67,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.5617
+  },
+  {
+    "frame_idx": 68,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.3474
+  },
+  {
+    "frame_idx": 69,
+    "status": "detected",
+    "boxes": 1,
+    "min_conf": 0.3154
+  },
+  {
+    "frame_idx": 70,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 71,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 72,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 73,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 74,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 75,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 76,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 77,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 78,
+    "status": "missed_needs_review",
+    "boxes": 0
+  },
+  {
+    "frame_idx": 79,
+    "status": "missed_needs_review",
+    "boxes": 0
+  }
+]

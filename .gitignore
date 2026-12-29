@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Machine learning weights, training runs, and exported models
+runs/
+**/runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*_ncnn_model/
+**/weights/*.pt
+**/weights/*.onnx
+**/weights/history/
+**/weights/candidates/
+
+# Datasets & large media captures
+**/data/raw/
+**/data/processed/
+**/data/live_capture/
+*.parquet
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jsonl
+
+# Prebuilt platform wheels (download or build on target Pi)
+**/pi_wheels/
+*.whl
+
+# Local runtime artifacts & calibration snapshots
+*.log
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "model_weights": "yolo26n.pt",
+  "dataset": {
+    "source_processed_dir": "data/processed/tools_yolo",
+    "processed_dir": "data/processed/pliers_yolo",
+    "plier_classes": ["Pliers", "Needle-nose pliers", "Cutting pliers"],
+    "motion_blur_ratio": 0.30,
+    "negative_ratio": 0.35
+  },
+  "train": {
+    "imgsz": 640,
+    "epochs": 35,
+    "patience": 12,
+    "batch": 16,
+    "workers": 4,
+    "lr0": 0.01,
+    "cos_lr": true,
+    "hsv_h": 0.02,
+    "hsv_s": 0.6,
+    "hsv_v": 0.6,
+    "degrees": 180.0,
+    "translate": 0.15,
+    "scale": 0.6,
+    "perspective": 0.0005,
+    "fliplr": 0.5,
+    "flipud": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.1,
+    "erasing": 0.4,
+    "close_mosaic": 5,
+    "project": "runs",
+    "name": "yolo26n_pliers"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "exported_paths": {
+    "pytorch": "/home/vinay/.t3/projects/arm-train/yolo26n-tools/weights/yolo26n_tools_best.pt",
+    "onnx": "/home/vinay/.t3/projects/arm-train/yolo26n-tools/weights/yolo26n_tools_best.onnx",
+    "ncnn": "/home/vinay/.t3/projects/arm-train/yolo26n-tools/weights/yolo26n_tools_best_ncnn_model"
+  },
+  "benchmarks": {
+    "pytorch_gpu": {
+      "preprocess_mean_ms": 0.318,
+      "inference_mean_ms": 3.054,
+      "inference_p95_ms": 3.277,
+      "postprocess_mean_ms": 0.412,
+      "total_mean_ms": 3.784,
+      "total_p95_ms": 4.05,
+      "model_fps": 327.43,
+      "end_to_end_fps": 264.27,
+      "image_decode_mean_ms": 1.036,
+      "runs": 100,
+      "device": "0"
+    },
+    "pytorch_cpu": {
+      "preprocess_mean_ms": 0.457,
+      "inference_mean_ms": 27.464,
+      "inference_p95_ms": 28.46,
+      "postprocess_mean_ms": 0.456,
+      "total_mean_ms": 28.377,
+      "total_p95_ms": 29.369,
+      "model_fps": 36.41,
+      "end_to_end_fps": 35.24,
+      "image_decode_mean_ms": 1.078,
+      "runs": 100,
+      "device": "cpu"
+    },
+    "onnx_cpu": {
+      "preprocess_mean_ms": 1.204,
+      "inference_mean_ms": 13.211,
+      "inference_p95_ms": 14.524,
+      "postprocess_mean_ms": 0.603,
+      "total_mean_ms": 15.018,
+      "total_p95_ms": 16.075,
+      "model_fps": 75.69,
+      "end_to_end_fps": 66.59,
+      "image_decode_mean_ms": 1.029,
+      "runs": 100,
+      "device": "cpu"
+    },
+    "ncnn_cpu": {
+      "preprocess_mean_ms": 0.546,
+      "inference_mean_ms": 36.137,
+      "inference_p95_ms": 50.343,
+      "postprocess_mean_ms": 0.731,
+      "total_mean_ms": 37.415,
+      "total_p95_ms": 52.788,
+      "model_fps": 27.67,
+      "end_to_end_fps": 26.73,
+      "image_decode_mean_ms": 1.002,
+      "runs": 100,
+      "device": "cpu"
+    }
+  }
+}

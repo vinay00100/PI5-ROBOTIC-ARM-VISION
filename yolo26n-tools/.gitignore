@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+data/raw/
+data/processed/
+data/live_capture/
+runs/
+pi_wheels/
+*.whl
+*.pt
+*.onnx
+*_ncnn_model/
+*.mp4
+*.avi
+*.jsonl

@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "model_weights": "yolo26n.pt",
+  "dataset": {
+    "hf_repo": "akameswa/tool-safety-dataset",
+    "license": "MIT",
+    "upstream_source": "https://universe.roboflow.com/objectdetection-w4liy/object_detection_2-j9tgq",
+    "raw_dir": "data/raw/tool_safety_parquet",
+    "processed_dir": "data/processed/tools_yolo",
+    "split_ratios": {
+      "train": 0.70,
+      "val": 0.20,
+      "test": 0.10
+    },
+    "excluded_classes": ["Hand", "Gun"],
+    "dedup_hamming_threshold": 8
+  },
+  "train": {
+    "imgsz": 640,
+    "epochs": 100,
+    "patience": 20,
+    "batch": 16,
+    "workers": 4,
+    "lr0": 0.01,
+    "cos_lr": true,
+    "hsv_h": 0.015,
+    "hsv_s": 0.6,
+    "hsv_v": 0.4,
+    "degrees": 15.0,
+    "translate": 0.1,
+    "scale": 0.4,
+    "fliplr": 0.5,
+    "flipud": 0.2,
+    "mosaic": 1.0,
+    "close_mosaic": 10,
+    "project": "runs",
+    "name": "yolo26n_tools"
+  },
+  "export": {
+    "imgsz": 640,
+    "warmup_runs": 10,
+    "benchmark_runs": 100
+  }
+}
